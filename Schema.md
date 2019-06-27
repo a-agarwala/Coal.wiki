@@ -29,7 +29,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `title`      | string    | not null              |
-| `rating`     | integer   | not null              |
+| `recommended`| boolean   | not null              |
 | `author_id`  | integer   | not null              |
 | `game_id`    | integer   | not null              |
 | `body`       | text      | not null              |
