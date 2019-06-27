@@ -28,7 +28,6 @@
 |  column name | data type |        details        |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `title`      | string    | not null              |
 | `recommended`| boolean   | not null              |
 | `author_id`  | integer   | not null              |
 | `game_id`    | integer   | not null              |
