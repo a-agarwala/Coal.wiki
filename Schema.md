@@ -1,0 +1,42 @@
+## `users`
+
+|    column name   | data type |          details          |
+|------------------|-----------|---------------------------|
+| `id`             | integer   | not null, primary key     |
+| `username`       | string    | not null, indexed, unique |
+| `wallet`         | integer   | not null, default: 0      |
+| `session_token`  | string    | not null, indexed, unique |
+| `password_digest`| string    | not null                  |
+
+
+## `games`
+
+|  column name   | data type |            details            |
+|----------------|-----------|-------------------------------|
+| `id`           | integer   | not null, primary key         |
+| `title`        | string    | not null, indexed, unique     |
+| `price`        | integer   | not null, at least: 1 (cents) |
+| `metascore`    | integer   | not null                      |
+| `developer`    | string    | not null                      |
+| `requirements` | text      | not null                      |
+| `side desc.`   | text      | not null                      |
+| `main desc.`   | text      | not null                      |
+
+
+## `reviews`
+
+|  column name | data type |        details        |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `title`      | string    | not null              |
+| `author_id`  | integer   | not null              |
+| `game_id`    | integer   | not null              |
+| `body`       | text      | not null              |
+| `created_at` | timestamp | not null              |
+
+## `users_owned_games`
+
+|  column name | data type | details  |
+|--------------|-----------|----------|
+| `owner_id`   | integer   | not null |
+| `game_id`    | integer   | not null |
