@@ -36,7 +36,8 @@
 
 ## `users_owned_games`
 
-|  column name | data type | details  |
-|--------------|-----------|----------|
-| `owner_id`   | integer   | not null |
-| `game_id`    | integer   | not null |
+|   column name   | data type | details  |
+|-----------------|-----------|----------|
+| `owner_id`      | integer   | not null |
+| `game_id`       | integer   | not null |
+| `purchase_date` | date      | not null |
