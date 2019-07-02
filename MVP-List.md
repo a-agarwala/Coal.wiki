@@ -8,26 +8,26 @@
 - demo login is available
 - users can't access certain features without being logged in, can't create new user account when logged in
 
-## 3. Game Sale Listings
-
-- All games available for sale are listed on homepage
-- Games can be sorted and filtered by genre and type tags
-
-## 4. Game Purchase Page
+## 3. Game Purchase Page
 
 - Games can be purchased from page by logged in users (shopping cart)
 - Game information and screenshots are displayed 
-
-## 5. Game Library
-
 - When a user purchases a game, it is added to users' account and displayed on the user's 'Game Library' page
 - This 'Game Library' page will display which games the user owns, and information about each game
 
-## 6. Reviews
+## 4. Reviews
 
 - Users can write and post reviews for games on the games' Purchase Pages
 - Users can edit their reviews (but can only add to existing review text, cannot delete it)
 - Users can delete their reviews
 - User review scores affect game's rating score
+
+## 5. Splash Page
+
+- All games available for sale are listed on homepage
+- Games can be sorted and filtered by genre and type tags
+
+## 6. Search for Games
+
 
 ## 7. Production README
