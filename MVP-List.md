@@ -15,7 +15,7 @@
 - When a user purchases a game, it is added to users' account and displayed on the user's 'Game Library' page
 - This 'Game Library' page will display which games the user owns, and information about each game
 
-## 4. Reviews
+## 4. Reviews (CRUD)
 
 - Users can write and post reviews for games on the games' Purchase Pages
 - Users can edit their reviews (but can only add to existing review text, cannot delete it)
@@ -24,10 +24,11 @@
 
 ## 5. Splash Page
 
-- All games available for sale are listed on homepage
+- All games available for sale are listed on this page
 - Games can be sorted and filtered by genre and type tags
 
 ## 6. Search for Games
 
+-Users can search for games by entering keywords into search bar on splash page
 
 ## 7. Production README
