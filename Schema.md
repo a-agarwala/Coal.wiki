@@ -85,7 +85,7 @@
 | `name`          | string    | not null              |
 
 
-## 'game_tags`
+## `game_tags`
 
 |   column name   | data type |        details        |
 |-----------------|-----------|-----------------------|
