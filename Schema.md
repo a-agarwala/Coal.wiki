@@ -19,8 +19,8 @@
 | `metascore`    | integer   | not null                      |
 | `developer`    | string    | not null                      |
 | `requirements` | text      | not null                      |
-| `side desc.`   | text      | not null                      |
-| `main desc.`   | text      | not null                      |
+| `small_desc`   | text      | not null                      |
+| `main_desc`    | text      | not null                      |
 
 
 ## `reviews`
@@ -41,3 +41,5 @@
 | `owner_id`      | integer   | not null |
 | `game_id`       | integer   | not null |
 | `purchase_date` | date      | not null |
+
+* foreign keys: `owner_id`-`users` table; `game_id`-`games` table
