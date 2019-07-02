@@ -60,7 +60,7 @@
               {
                sessionErrors: ['invalid password'],
                shoppingErrors: ['insufficient funds'],
-               }
+              }
     }
   
 }
