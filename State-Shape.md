@@ -10,16 +10,23 @@
         },
         games: {
              1: {
-                id: 1
-                title: 'Half-Life 2'
+                id: 1,
+                title: 'Half-Life 2',
                 price: 1999,
                 metascore: 96,
                 developer: 'Valve',
                 requirements: (text),
                 sideDesc: (text),   
                 mainDesc: (text),
+                tagIds: [4, 14, 23]
              }
         },
+        tags: {
+            3: {
+               id: 3,
+               gameIds: [6, 8, 19, 26]
+            }
+        }
         reviews: {
               1: {
                 id: 1
@@ -38,17 +45,15 @@
                 purchaseDate: '12/1/07 12:13pm',
                }
         },
+        shoppingCart: {
+               1: {
+                gameIdsInCart: [3, 5, 9]
+               }
+        },
     },
 
     session: {
-              {
                currentUserId: 1,
-               shoppingCart: {
-                        { 
-                         gameIdsInCart: [2, 3, 7]
-                        }
-               }
-               }
     },
 
     errors: {
