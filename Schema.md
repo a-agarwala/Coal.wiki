@@ -12,6 +12,7 @@
 | `password_digest`| string    | not null                  |
 | `created_at`     | datetime  | not null                  |
 
+* associations: has_many owned_games ; has_one shopping_cart
 
 ## `games`
 
