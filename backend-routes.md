@@ -7,7 +7,7 @@
 ## API Endpoints
 
 
-`### users `
+### `users `
 
 `POST /api/users` - create new user
 
@@ -16,21 +16,21 @@
 `PATCH /api/users/:id` - give game ownership to user after they purchase a game
 
 
-`### session `
+### `session `
 
 `POST /api/session` - log in
 
 `DELETE /api/session` - log out
 
 
-`### games `
+### `games `
 
 `GET /api/games ` - get list of all games
 
 `GET /api/games/:id - get information on specific game
 
 
-`### reviews `
+### `reviews `
 
 `POST /api/games/:id/reviews` - create new game review
 
@@ -43,14 +43,14 @@
 `PATCH /api/games/:id/reviews/:id` - user updates a specific review for a game
 
 
-`### shopping_carts `
+### `shopping_carts `
 
 `POST /api/shopping_carts` - create new shopping cart, get user_id from current user, set id of cart to === user_id
 
 `DELETE /api/shopping_carts` - delete shopping cart, get id of cart from current user
 
 
-`### cart_games `
+### `cart_games `
 
 `POST /api/cart_games` - add game to shopping cart, get shopping cart id from current user's id
 
